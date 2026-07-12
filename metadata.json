@@ -1,0 +1,8 @@
+{
+  "name": "Remix - Employee Management",
+  "description": "LendSwift Employee Management Suite featuring shift scheduling, automated adherence tracking, and manager audit timelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
